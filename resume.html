@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | Jeevitha S</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Primary Navigation">
+      <a href="index.html" class="brand-link">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Jeevitha S.</span>
+      </a>
+      <button type="button" id="navToggle" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <ul id="navLinks" class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="resume.html" class="nav-link">Resume</a></li>
+        <li><a href="biodata.html" class="nav-link">Bio-data</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-container">
+    <section class="soft-card page-banner reveal-item">
+      <div>
+        <span class="eyebrow-pill">Curriculum Vitae</span>
+        <h1>Jeevitha S</h1>
+        <p>CSE Student &amp; Aspiring Software Developer &middot; Shivamogga, Karnataka</p>
+        <div class="meta-chips" style="margin-top: 0.9rem; margin-bottom: 0;">
+          <span class="meta-chip"><strong>Email:</strong> jeevus2006gmail.com</span>
+          <span class="meta-chip"><strong>Location:</strong> Shivamogga, Karnataka</span>
+        </div>
+      </div>
+      <div class="action-row no-print">
+        <button type="button" id="printPdfBtn" class="btn btn-coral">Print / Save as PDF</button>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="education-title">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">Academic Background</span>
+          <h2 id="education-title" class="section-title">Education</h2>
+        </div>
+      </div>
+      <div class="grid-3">
+        <article class="soft-card reveal-item">
+          <span class="card-tag">Undergraduate</span>
+          <h3 class="card-heading">B.E. in Computer Science and Engineering (CSE)</h3>
+          <p class="card-copy">Currently pursuing undergraduate studies in Computer Science and Engineering.</p>
+        </article>
+
+        <article class="soft-card reveal-item">
+          <span class="card-tag">Pre-University</span>
+          <h3 class="card-heading">2nd PUC</h3>
+          <span class="score-badge">84%</span>
+        </article>
+
+        <article class="soft-card reveal-item">
+          <span class="card-tag">Secondary School</span>
+          <h3 class="card-heading">SSLC (10th)</h3>
+          <span class="score-badge">74%</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="skills-title">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">Core Competencies</span>
+          <h2 id="skills-title" class="section-title">Technical Skills</h2>
+        </div>
+      </div>
+      <div class="soft-card reveal-item">
+        <div class="skill-list">
+          <span class="skill-pill"><span class="skill-dot" aria-hidden="true"></span>Python</span>
+          <span class="skill-pill"><span class="skill-dot" aria-hidden="true"></span>SQL</span>
+          <span class="skill-pill"><span class="skill-dot" aria-hidden="true"></span>HTML5 &amp; CSS3</span>
+          <span class="skill-pill"><span class="skill-dot" aria-hidden="true"></span>JavaScript</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="project-title">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">Featured Work</span>
+          <h2 id="project-title" class="section-title">Project</h2>
+        </div>
+      </div>
+      <article class="soft-card reveal-item">
+        <span class="card-tag">Web Application</span>
+        <h3 class="card-heading">College Bus Allocation &amp; Commute Management System</h3>
+        <p class="card-copy">
+          A web-based system designed to organize student bus allocation, route/stop assignments, and commute tracking cleanly.
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Jeevitha S &middot; Shivamogga, Karnataka &middot; jeevus2006gmail.com</p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>

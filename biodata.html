@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bio-data | Jeevitha S</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Primary Navigation">
+      <a href="index.html" class="brand-link">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Jeevitha S.</span>
+      </a>
+      <button type="button" id="navToggle" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <ul id="navLinks" class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="resume.html" class="nav-link">Resume</a></li>
+        <li><a href="biodata.html" class="nav-link">Bio-data</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-container">
+    <section class="soft-card page-banner reveal-item">
+      <div>
+        <span class="eyebrow-pill">Personal Profile</span>
+        <h1>Personal Bio-data</h1>
+        <p>Jeevitha S &middot; CSE Student &amp; Aspiring Software Developer</p>
+      </div>
+      <div class="action-row no-print">
+        <button type="button" id="printPdfBtn" class="btn btn-coral">Print / Save as PDF</button>
+      </div>
+    </section>
+
+    <section class="soft-card reveal-item" aria-labelledby="biodata-details-title">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">Profile Summary</span>
+          <h2 id="biodata-details-title" class="section-title">Personal &amp; Contact Details</h2>
+        </div>
+      </div>
+
+      <table class="biodata-table">
+        <tbody>
+          <tr>
+            <th scope="row">Full Name</th>
+            <td>Jeevitha S</td>
+          </tr>
+          <tr>
+            <th scope="row">Date of Birth</th>
+            <td>25/11/2006</td>
+          </tr>
+          <tr>
+            <th scope="row">Languages Known</th>
+            <td>Kannada, English</td>
+          </tr>
+          <tr>
+            <th scope="row">Hobbies &amp; Interests</th>
+            <td>Guitar</td>
+          </tr>
+          <tr>
+            <th scope="row">Location</th>
+            <td>Shivamogga, Karnataka</td>
+          </tr>
+          <tr>
+            <th scope="row">Email</th>
+            <td>jeevus2006gmail.com</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <div class="action-row no-print" style="margin-top: 1.5rem;">
+      <a href="index.html" class="btn btn-outline">&larr; Back to Home</a>
+      <a href="resume.html" class="btn btn-outline">View Resume &rarr;</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Jeevitha S &middot; Shivamogga, Karnataka &middot; jeevus2006gmail.com</p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>
